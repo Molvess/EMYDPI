@@ -9,15 +9,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-14161F?style=for-the-badge" alt="MIT lisansı"></a>
 </p>
 
-## Molvess Windows fork’u
-
-Yurt ağında Steam, Epic Games, Discord ve Roblox’a bağlanırken yaşadığım sorunlar için [Yiğit Can İslamoğlu’nun EMYDPI projesini](https://github.com/yigitislamoglu/EMYDPI) temel aldım. Yalnızca seçilen hizmetlerin trafiğini yönlendirme yaklaşımını koruyarak Windows’a iki yeni profil ve toplu site yönetimi ekledim.
-
-**[Windows için fork’u indir (ZIP)](https://github.com/Molvess/EMYDPI/archive/refs/heads/main.zip)** · Arşivi çıkarıp klasördeki **EMYDPI.bat** dosyasını aç. Üstteki sürüm rozeti ve diğer platformların indirme bağlantıları ana projeye aittir.
-
 EMYDPI, Türkiye'de Discord, Roblox ve Wattpad'e bağlanmanı kolaylaştıran ücretsiz ve açık kaynaklı bir araçtır. Uzak bir VPN sunucusu kullanmaz. Bağlantıyı kendi cihazında hazırlar ve doğrudan servise gönderir.
 
-Windows sürümünde Steam ve Epic Games profillerini de seçebilir, kendi sitelerini ekleyebilir ve bu sitelerin kullandığı kaynak adreslerini topluca bulabilirsin.
+Bu fork’un Windows sürümünde Steam ve Epic Games’i de seçebilirsin. Kendi sitelerini satır satır eklediğinde EMYDPI, bu sitelerin kullandığı içerik dağıtım ağı (CDN) adreslerini otomatik olarak bulur.
 
 ## İndir
 
@@ -27,6 +21,8 @@ Windows sürümünde Steam ve Epic Games profillerini de seçebilir, kendi sitel
 | **Android 10+** | **[EMYDPI-Android.apk](https://github.com/yigitislamoglu/EMYDPI/releases/download/android-3.0.0/EMYDPI-Android.apk)** | İndir, yükle, **Başlat**'a dokun |
 | **Linux** | [EMYDPI-Linux.tar.gz](https://github.com/yigitislamoglu/EMYDPI/releases/latest/download/EMYDPI-Linux.tar.gz) | [Üç satır komut](docs/KURULUM.md#linux) |
 | **macOS 13+** (beta) | [Apple Silicon](https://github.com/yigitislamoglu/EMYDPI/releases/download/macos-2.4.0-beta.1/EMYDPI-macOS-arm64.dmg) · [Intel](https://github.com/yigitislamoglu/EMYDPI/releases/download/macos-2.4.0-beta.1/EMYDPI-macOS-x86_64.dmg) | [macOS sayfası](macos/README.md) |
+
+Windows bağlantısı bu fork’un kaynak kodunu indirir. Sürüm rozeti ve diğer platformların indirme bağlantıları [ana projeye](https://github.com/yigitislamoglu/EMYDPI) aittir.
 
 Adım adım anlatım: **[Kurulum rehberi](docs/KURULUM.md)** · Takıldıysan: **[Sorun çözme](docs/SORUN-COZME.md)**
 
