@@ -9,6 +9,12 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-14161F?style=for-the-badge" alt="MIT lisansı"></a>
 </p>
 
+## Molvess Windows fork’u
+
+Yurt ağında Steam, Epic Games, Discord ve Roblox’a bağlanırken yaşadığım sorunlar için [Yiğit Can İslamoğlu’nun EMYDPI projesini](https://github.com/yigitislamoglu/EMYDPI) temel aldım. Yalnızca seçilen hizmetlerin trafiğini yönlendirme yaklaşımını koruyarak Windows’a iki yeni profil ve toplu site yönetimi ekledim.
+
+**[Windows için fork’u indir (ZIP)](https://github.com/Molvess/EMYDPI/archive/refs/heads/main.zip)** · Arşivi çıkarıp klasördeki **EMYDPI.bat** dosyasını aç. Üstteki sürüm rozeti ve diğer platformların indirme bağlantıları ana projeye aittir.
+
 EMYDPI, Türkiye'de Discord, Roblox ve Wattpad'e bağlanmanı kolaylaştıran ücretsiz ve açık kaynaklı bir araçtır. Uzak bir VPN sunucusu kullanmaz. Bağlantıyı kendi cihazında hazırlar ve doğrudan servise gönderir.
 
 Windows sürümünde Steam ve Epic Games profillerini de seçebilir, kendi sitelerini ekleyebilir ve bu sitelerin kullandığı kaynak adreslerini topluca bulabilirsin.
@@ -17,7 +23,7 @@ Windows sürümünde Steam ve Epic Games profillerini de seçebilir, kendi sitel
 
 | Cihazın | İndir | Nasıl kurulur? |
 | --- | --- | --- |
-| **Windows 10 / 11** | **[EMYDPI.zip](https://github.com/yigitislamoglu/EMYDPI/releases/latest/download/EMYDPI.zip)** | İndir, klasöre çıkar, **EMYDPI.bat**'ı aç, **Kur**'a bas |
+| **Windows 10 / 11** | **[EMYDPI-main.zip](https://github.com/Molvess/EMYDPI/archive/refs/heads/main.zip)** | İndir, klasöre çıkar, **EMYDPI.bat**'ı aç, **Kur**'a bas |
 | **Android 10+** | **[EMYDPI-Android.apk](https://github.com/yigitislamoglu/EMYDPI/releases/download/android-3.0.0/EMYDPI-Android.apk)** | İndir, yükle, **Başlat**'a dokun |
 | **Linux** | [EMYDPI-Linux.tar.gz](https://github.com/yigitislamoglu/EMYDPI/releases/latest/download/EMYDPI-Linux.tar.gz) | [Üç satır komut](docs/KURULUM.md#linux) |
 | **macOS 13+** (beta) | [Apple Silicon](https://github.com/yigitislamoglu/EMYDPI/releases/download/macos-2.4.0-beta.1/EMYDPI-macOS-arm64.dmg) · [Intel](https://github.com/yigitislamoglu/EMYDPI/releases/download/macos-2.4.0-beta.1/EMYDPI-macOS-x86_64.dmg) | [macOS sayfası](macos/README.md) |
@@ -31,7 +37,7 @@ Adım adım anlatım: **[Kurulum rehberi](docs/KURULUM.md)** · Takıldıysan: *
 
 ### Windows 10 / 11
 
-1. **[EMYDPI.zip](https://github.com/yigitislamoglu/EMYDPI/releases/latest/download/EMYDPI.zip)** dosyasını indir ve masaüstü gibi bir yere klasör olarak çıkar.
+1. **[EMYDPI-main.zip](https://github.com/Molvess/EMYDPI/archive/refs/heads/main.zip)** dosyasını indir ve masaüstü gibi bir yere klasör olarak çıkar.
 2. Klasördeki **EMYDPI.bat** dosyasını aç, izin isterse **Evet** de.
 3. **Kur**'a bas ve bitmesini bekle.
 4. Discord, Roblox, Wattpad, Steam veya Epic Games açıksa kapatıp yeniden aç.
