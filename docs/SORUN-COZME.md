@@ -2,7 +2,7 @@
 
 **Önce şu üçünü dene.** Sorunların çoğu bunlardan biriyle çözülür:
 
-1. [En son sürümü](https://github.com/yigitislamoglu/EMYDPI/releases/latest) kur.
+1. [En son sürümü](https://github.com/Molvess/EMYDPI/releases/latest) kur.
 2. Panelde **Bağlantı testi → Testi başlat**'a bas. Hattında çalışan yöntemi bulup kaydeder.
 3. Discord'u veya Roblox'u tamamen kapatıp yeniden aç.
 
@@ -64,7 +64,7 @@ Kaspersky'de şöyle görünebilir:
 Yani uyarı yanlış olabilir, ama eline sahte bir dosya geçmiş de olabilir. **Antivirüsünü kapatma**, şöyle ayır:
 
 1. **Uyarıdaki Konum satırına bak.** EMYDPI'nin dosyaları `C:\Program Files\EMYDPI` klasöründe veya indirdiğin yerdedir. Başka bir programı gösteriyorsa konu EMYDPI değildir, antivirüsünün önerdiği temizliği yap.
-2. **Dosyayı nereden indirdiğini hatırla.** Yalnızca [bu deponun Releases sayfası](https://github.com/yigitislamoglu/EMYDPI/releases) bize aittir. Başka yerden aldıysan antivirüsünün temizlemesine izin ver.
+2. **Dosyayı nereden indirdiğini hatırla.** Bu Windows paketinin kaynağı [Molvess/EMYDPI sürümleridir](https://github.com/Molvess/EMYDPI/releases). Başka yerden aldıysan antivirüsünün temizlemesine izin ver.
 3. **[SHA-256 değerini karşılaştır](KURULUM.md#dosyanın-gerçek-olduğunu-kontrol-et).**
    - **Tutmuyorsa** dosya bizim değildir. Çalıştırma, antivirüsün temizlesin.
    - **Tutuyorsa** dosya yayımladığımız dosyadır, yolda değiştirilmemiştir.

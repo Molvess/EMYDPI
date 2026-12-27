@@ -1,5 +1,12 @@
 # Değişiklik Günlüğü
 
+## [Windows 2.7.3](https://github.com/Molvess/EMYDPI/releases/tag/v2.7.3) - 2026-12-27
+
+- Steam ve Epic Games profilleri eklendi. Roblox için ek kaynak adresleri tanımlandı.
+- Siteler satır satır eklenebiliyor. Kaynak adresleri otomatik bulunuyor ve tek tek veya topluca yenilenebiliyor.
+- Arayüzde metin yerleşimi düzeltildi. Ayarları uygularken Discord artık kendiliğinden açılmıyor.
+- Windows güncelleme bildirimi bu fork’un sürümlerini takip ediyor.
+
 ## [Android 3.0.0] - 2026-12-25
 
 Android sürümü betadan çıktı.

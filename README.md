@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yigitislamoglu/EMYDPI/releases/latest"><img src="https://img.shields.io/github/v/release/yigitislamoglu/EMYDPI?style=for-the-badge&color=5865F2&label=S%C3%BCr%C3%BCm" alt="Son sürüm"></a>
-  <a href="https://github.com/yigitislamoglu/EMYDPI/releases"><img src="https://img.shields.io/github/downloads/yigitislamoglu/EMYDPI/total?style=for-the-badge&color=14161F&label=%C4%B0ndirme" alt="Toplam indirme"></a>
+  <a href="https://github.com/Molvess/EMYDPI/releases/latest"><img src="https://img.shields.io/github/v/release/Molvess/EMYDPI?style=for-the-badge&color=5865F2&label=S%C3%BCr%C3%BCm" alt="Son sürüm"></a>
+  <a href="https://github.com/Molvess/EMYDPI/releases"><img src="https://img.shields.io/github/downloads/Molvess/EMYDPI/total?style=for-the-badge&color=14161F&label=%C4%B0ndirme" alt="Toplam indirme"></a>
   <a href="https://github.com/yigitislamoglu/EMYDPI"><img src="https://img.shields.io/github/stars/yigitislamoglu/EMYDPI?style=for-the-badge&color=14161F&label=Y%C4%B1ld%C4%B1z" alt="Yıldız"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-14161F?style=for-the-badge" alt="MIT lisansı"></a>
 </p>
@@ -17,12 +17,12 @@ Bu fork’un Windows sürümünde Steam ve Epic Games’i de seçebilirsin. Kend
 
 | Cihazın | İndir | Nasıl kurulur? |
 | --- | --- | --- |
-| **Windows 10 / 11** | **[EMYDPI-main.zip](https://github.com/Molvess/EMYDPI/archive/refs/heads/main.zip)** | İndir, klasöre çıkar, **EMYDPI.bat**'ı aç, **Kur**'a bas |
+| **Windows 10 / 11** | **[EMYDPI.zip](https://github.com/Molvess/EMYDPI/releases/latest/download/EMYDPI.zip)** | İndir, klasöre çıkar, **EMYDPI.bat**'ı aç, **Kur**'a bas |
 | **Android 10+** | **[EMYDPI-Android.apk](https://github.com/yigitislamoglu/EMYDPI/releases/download/android-3.0.0/EMYDPI-Android.apk)** | İndir, yükle, **Başlat**'a dokun |
 | **Linux** | [EMYDPI-Linux.tar.gz](https://github.com/yigitislamoglu/EMYDPI/releases/latest/download/EMYDPI-Linux.tar.gz) | [Üç satır komut](docs/KURULUM.md#linux) |
 | **macOS 13+** (beta) | [Apple Silicon](https://github.com/yigitislamoglu/EMYDPI/releases/download/macos-2.4.0-beta.1/EMYDPI-macOS-arm64.dmg) · [Intel](https://github.com/yigitislamoglu/EMYDPI/releases/download/macos-2.4.0-beta.1/EMYDPI-macOS-x86_64.dmg) | [macOS sayfası](macos/README.md) |
 
-Windows bağlantısı bu fork’un kaynak kodunu indirir. Sürüm rozeti ve diğer platformların indirme bağlantıları [ana projeye](https://github.com/yigitislamoglu/EMYDPI) aittir.
+Windows paketi [Molvess sürümlerinden](https://github.com/Molvess/EMYDPI/releases) indirilir. Diğer platformların bağlantıları [ana projeye](https://github.com/yigitislamoglu/EMYDPI) aittir.
 
 Adım adım anlatım: **[Kurulum rehberi](docs/KURULUM.md)** · Takıldıysan: **[Sorun çözme](docs/SORUN-COZME.md)**
 
@@ -33,7 +33,7 @@ Adım adım anlatım: **[Kurulum rehberi](docs/KURULUM.md)** · Takıldıysan: *
 
 ### Windows 10 / 11
 
-1. **[EMYDPI-main.zip](https://github.com/Molvess/EMYDPI/archive/refs/heads/main.zip)** dosyasını indir ve masaüstü gibi bir yere klasör olarak çıkar.
+1. **[EMYDPI.zip](https://github.com/Molvess/EMYDPI/releases/latest/download/EMYDPI.zip)** dosyasını indir ve masaüstü gibi bir yere klasör olarak çıkar.
 2. Klasördeki **EMYDPI.bat** dosyasını aç, izin isterse **Evet** de.
 3. **Kur**'a bas ve bitmesini bekle.
 4. Discord, Roblox, Wattpad, Steam veya Epic Games açıksa kapatıp yeniden aç.
@@ -174,12 +174,12 @@ Programın tamamı bu depoda, istediğin dosyayı açıp okuyabilirsin:
 | [emydpi-gui.ps1](emydpi-gui.ps1) | Panel |
 | [android/](android) · [linux/](linux) · [macos/](macos) | Diğer platformlar |
 
-Windows paketinde derlenmiş dosya bulunmaz, kurulumda çalışan kod burada gördüğün koddur. Kurulum, her değişiklikte temiz bir Windows'a kurulup kaldırılarak [GitHub Actions](https://github.com/yigitislamoglu/EMYDPI/actions)'ta denenir. Android uygulaması da orada bu koddan derlenir: [derleme adımları](android/README.md#kaynaktan-derleme).
+Windows hizmeti kurulum sırasında paketteki kaynak koddan derlenir. İndirdiğin arşivi [kurulum rehberindeki adımlarla](docs/KURULUM.md#dosyanın-gerçek-olduğunu-kontrol-et) doğrulayabilirsin. Android uygulaması ana projede [bu adımlarla](https://github.com/yigitislamoglu/EMYDPI/blob/main/android/README.md#kaynaktan-derleme) derlenir.
 
 Bağlantının nasıl çalıştığını merak ediyorsan: **[EMYDPI nasıl çalışır?](NASIL-CALISIR.md)**
 
 ## Bağlantılar
 
-[Kurulum rehberi](docs/KURULUM.md) · [Sorun çözme](docs/SORUN-COZME.md) · [Değişiklik günlüğü](CHANGELOG.md) · [Tüm sürümler](https://github.com/yigitislamoglu/EMYDPI/releases) · [Sorun bildir](https://github.com/yigitislamoglu/EMYDPI/issues/new/choose)
+[Kurulum rehberi](docs/KURULUM.md) · [Sorun çözme](docs/SORUN-COZME.md) · [Değişiklik günlüğü](CHANGELOG.md) · [Windows sürümleri](https://github.com/Molvess/EMYDPI/releases) · [Sorun bildir](https://github.com/yigitislamoglu/EMYDPI/issues/new/choose)
 
 <sub>EMYDPI'nin Discord, Roblox, Wattpad, Steam veya Epic Games ile bağlantısı yoktur. [MIT lisansı](LICENSE) © Yiğit Can İslamoğlu</sub>

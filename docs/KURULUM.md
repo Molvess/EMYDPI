@@ -12,13 +12,13 @@ Takılırsan: [Sorun çözme](SORUN-COZME.md)
 
 **Gereken:** 64 bit Windows 10 (1809 veya üzeri) ya da Windows 11, yönetici izni.
 
-1. **[EMYDPI.zip](https://github.com/yigitislamoglu/EMYDPI/releases/latest/download/EMYDPI.zip)** dosyasını indir.
+1. **[EMYDPI.zip](https://github.com/Molvess/EMYDPI/releases/latest/download/EMYDPI.zip)** dosyasını indir.
 2. Dosyaya sağ tıkla, **Tümünü ayıkla** de ve silmeyeceğin bir klasör seç. Zip'in içinden çalıştırma.
 3. Klasördeki **EMYDPI.bat** dosyasını aç, Windows izin isterse **Evet** de.
 4. **Kur**'a bas ve bitmesini bekle.
 5. Discord veya Roblox açıksa kapatıp yeniden aç.
 
-Discord ve Roblox hazır seçili gelir. Wattpad'i eklemek veya birini kapatmak için paneldeki anahtarı değiştirip **Uygula**'ya bas.
+Discord ve Roblox hazır seçili gelir. Steam, Epic Games veya Wattpad’i eklemek ya da bir servisi kapatmak için paneldeki anahtarı değiştirip **Uygula**'ya bas.
 
 **Pakette `.exe` yok**, hepsi okunabilir metin dosyası. EMYDPI'nin Windows hizmeti kurulum sırasında bu dosyalardan senin bilgisayarında oluşturulur ve `C:\Program Files\EMYDPI` klasörüne konur.
 
@@ -98,4 +98,4 @@ EMYDPI, Mac'te uygulama açık kaldığı sürece çalışır. **Kaldırmak içi
 Get-FileHash .\EMYDPI.zip -Algorithm SHA256
 ```
 
-Çıkan değer, [sürüm sayfasındaki](https://github.com/yigitislamoglu/EMYDPI/releases/latest) `SHA256SUMS.txt` dosyasında yazanla aynı olmalı. Büyük küçük harf fark etmez. Farklıysa dosyayı sil.
+Çıkan değer, [sürüm sayfasındaki](https://github.com/Molvess/EMYDPI/releases/latest) `SHA256SUMS.txt` dosyasında yazanla aynı olmalı. Büyük küçük harf fark etmez. Farklıysa dosyayı sil.

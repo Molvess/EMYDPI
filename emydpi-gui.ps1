@@ -1426,7 +1426,7 @@ $ui.CfDnsBtn.Add_Click({
 $ui.FolderBtn.Add_Click({ Start-Process explorer.exe -ArgumentList "`"$Dir`"" })
 $ui.RepoBtn.Add_Click({ Open-Url $Repo })
 $ui.AskBtn.Add_Click({ Open-Url "$Repo/issues/new/choose" })
-$ui.UpdateBtn.Add_Click({ Open-Url "$Repo/releases/latest" })
+$ui.UpdateBtn.Add_Click({ Open-Url "https://github.com/Molvess/EMYDPI/releases/latest" })
 $ui.CloseBtn.Add_Click({ $win.Close() })
 $ui.MinBtn.Add_Click({ $win.WindowState = 'Minimized' })
 foreach ($d in 'TitleBar', 'DragSide') { $ui[$d].Add_MouseLeftButtonDown({ try { $win.DragMove() } catch { } }) }
@@ -1469,7 +1469,7 @@ $win.Add_ContentRendered({
             $client.Timeout = [TimeSpan]::FromSeconds(6)
             $client.MaxResponseContentBufferSize = 512KB
             $client.DefaultRequestHeaders.UserAgent.ParseAdd("EMYDPI/$Version")
-            $script:upd = @{ P = $client; H = $client.GetStringAsync('https://api.github.com/repos/yigitislamoglu/EMYDPI/releases/latest') }
+            $script:upd = @{ P = $client; H = $client.GetStringAsync('https://api.github.com/repos/Molvess/EMYDPI/releases/latest') }
         } catch { if ($client) { $client.Dispose() } }
     }
 })
